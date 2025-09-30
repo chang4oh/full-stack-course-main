@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Chang Oh | Software Developer</title>
+
+		<!-- Bootstrap -->
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			crossorigin="anonymous"
+		/>
+
+		<!-- Font Awesome -->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+			crossorigin="anonymous"
+			referrerpolicy="no-referrer"
+		/>
+
+		<link
+			rel="shortcut icon"
+			href="./images/pokemon-logo.jpeg"
+			type="image/x-icon"
+		/>
+
+		<style>
+			body {
+				font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+				transition: background-color 0.4s ease;
+			}
+			#hero {
+				min-height: 80vh;
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				text-align: center;
+			}
+			.color-tools {
+				margin-top: 1rem;
+			}
+			footer {
+				background: #f8f9fa;
+				padding: 1rem 0;
+				margin-top: 3rem;
+				text-align: center;
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+				<div class="container">
+					<a class="navbar-brand fw-bold" href="/">Chang Oh</a>
+					<div class="ms-auto d-flex gap-3">
+						<a
+							target="_blank"
+							href="https://github.com/chang4oh"
+							aria-label="GitHub"
+						>
+							<i class="fa-brands fa-github fa-lg"></i>
+						</a>
+						<a
+							target="_blank"
+							href="https://www.linkedin.com/in/chang-oh/"
+							aria-label="LinkedIn"
+						>
+							<i class="fa-brands fa-linkedin fa-lg"></i>
+						</a>
+					</div>
+				</div>
+			</nav>
+		</header>
+
+		<main class="container">
+			<!-- Hero -->
+			<section id="hero" class="mt-5">
+				<h1 class="display-4 fw-bold">Welcome Traveler! I'm Chang</h1>
+				<p class="lead text-muted">Software Developer | AI Enthusiast</p>
+				<p class="fw-medium mx-auto" style="max-width: 650px">
+					I began my software development journey in 2023 with projects like my
+					portfolio site, a weather app, and a calculator. Since then, I’ve
+					expanded into AI, JavaScript (and its React framework), and I continue
+					to learn and grow every day.
+				</p>
+				<!-- <div class="mt-3">
+					<a href="mailto:youremail@example.com" class="btn btn-primary me-2"
+						>Email Me</a
+					>
+					<a
+						href="https://github.com/chang4oh"
+						target="_blank"
+						class="btn btn-dark me-2"
+						>GitHub</a
+					>
+					<a
+						href="https://www.linkedin.com/in/chang-oh/"
+						target="_blank"
+						class="btn btn-info"
+						>LinkedIn</a
+					>
+				</div> -->
+
+				<!-- Color Wheel -->
+				<div class="color-tools">
+					<p class="fw-bold">🎨 Try my Color Wheel!</p>
+					<input
+						type="color"
+						id="color-picker"
+						class="form-control-color me-2"
+						value="#0084ff"
+					/>
+					<button
+						id="reset-color"
+						class="btn btn-outline-secondary btn-sm mt-2"
+					>
+						Reset
+					</button>
+				</div>
+			</section>
+
+			<hr class="my-5" />
+
+			<!-- Skills -->
+			<section id="skills">
+				<h2 class="fw-bold mb-4">Skills</h2>
+				<div class="row g-4">
+					<div class="col-md-4">
+						<div class="card shadow-sm h-100">
+							<div class="card-body">
+								<h5 class="card-title">JavaScript</h5>
+								<p class="card-text">ReactJS | NodeJS | ExpressJS</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="card shadow-sm h-100">
+							<div class="card-body">
+								<h5 class="card-title">Python</h5>
+								<p class="card-text">Pandas | Keras | TensorFlow | OpenAI</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="card shadow-sm h-100">
+							<div class="card-body">
+								<h5 class="card-title">Web & Databases</h5>
+								<p class="card-text">Bootstrap | TailwindCSS | PostgreSQL</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<hr class="my-5" />
+
+			<!-- Projects -->
+			<section id="projects">
+				<h2 class="fw-bold mb-4">Latest Project</h2>
+				<div class="card shadow-sm">
+					<div class="card-body">
+						<h6 class="text-muted">Year 2024</h6>
+						<h5 class="card-title">Credit Card Complaint Categorizer</h5>
+						<p class="card-text">
+							Categorizes credit card complaints using HuggingFace AI models
+							with ReactJS and Pinecone.
+						</p>
+						<span class="badge bg-primary">HuggingFace</span>
+						<span class="badge bg-dark">ReactJS</span>
+						<span class="badge bg-success">Pinecone</span>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- Footer -->
+		<footer>
+			<p class="mb-0">
+				&copy; 2025 <a href="/" class="fw-bold">Chang Oh</a> | ⭐ Star my work
+				on <a href="https://github.com/chang4oh">GitHub</a>
+			</p>
+		</footer>
+
+		<script>
+			document.getElementById("color-picker").addEventListener("input", () => {
+				document.body.style.backgroundColor =
+					document.getElementById("color-picker").value;
+			});
+
+			document.getElementById("reset-color").addEventListener("click", () => {
+				const picker = document.getElementById("color-picker");
+				picker.value = "#0084ff";
+				document.body.style.backgroundColor = "white";
+			});
+		</script>
+	</body>
+</html>
